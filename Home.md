@@ -1,5 +1,9 @@
 Welcome to the mpf wiki!
 
+spring boot security mysql with user roles
+https://medium.com/@gustavo.ponce.ch/spring-boot-spring-mvc-spring-security-mysql-a5d8545d837d
+
+
 
 to schecle without @enableScheduler annotation. add the below dependency
 
